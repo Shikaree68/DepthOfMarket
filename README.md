@@ -2,6 +2,7 @@
 
 # DepthOfMarket
 
+[![CI](https://github.com/Shikaree68/DepthOfMarket/actions/workflows/ci.yml/badge.svg)](https://github.com/Shikaree68/DepthOfMarket/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
 Учебное тестовое задание: стакан заявок (order book) на C++20. Поддерживает
